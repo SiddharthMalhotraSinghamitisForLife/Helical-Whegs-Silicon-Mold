@@ -1,4 +1,4 @@
 # Helical-Whegs-Silicon-Mold
 My silicon wheels can be used in various robots for grip and traction while still being able to turn freely. They have whegs that grab onto debris or obstacles to help drag the robot. This is the CAD design for the mold in which you will put the core(also included) and then fill it up with silicon. There is a left wheel and a right wheel, they are different because they must be positioned in such a manner that the direction of the whegs pushes debris from the wheels away from the bot and not under. The whegs have a 45 degree helical twist which ensures that at all points atleast 1 part of the wheel ius in contanct with the ground to maximise stability. 
 
-*I connected hackatime to fusion 360 quite late when i was almost done making the mould because I didn't know you could connect it to fusion so pls forgive me for not including changes i have made to this design over time. I just wanted to share my idea with you guys. Pls accept this, its just 35 minutes.
+My omni wheels have to be conected using a wire put in the holesto connect the indivisual rollers. it is very convnient and can be used for bots needing omni directional movement.
